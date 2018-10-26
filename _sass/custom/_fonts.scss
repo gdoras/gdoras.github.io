@@ -1,0 +1,23 @@
+@font-face {
+    font-family: "Latin Modern Roman";
+    src: url("/assets/fonts/lmroman/lmroman10-regular.otf") format("opentype");
+}
+
+@font-face {
+    font-family: "Latin Modern Roman";
+    font-weight: bold;
+    src: url("/assets/fonts/lmroman/lmroman10-bold.otf") format("opentype");
+}
+
+@font-face {
+    font-family: "Latin Modern Roman";
+    font-style: italic, oblique;
+    src: url("/assets/fonts/lmroman/lmroman10-italic.otf") format("opentype");
+}
+
+@font-face {
+    font-family: "Latin Modern Roman";
+    font-style: italic, oblique;
+    font-weight: bold;
+    src: url("/assets/fonts/lmroman/lmroman10-bolditalic.otf") format("opentype");
+}
