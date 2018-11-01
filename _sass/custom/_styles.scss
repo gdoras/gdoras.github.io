@@ -1,7 +1,23 @@
-body {
-font-family: "Latin Modern";
-}
 
 .aparte {
-	font-size: 0.9rem
+	font-size: 0.9rem;
+	padding-left: 1rem;
+}
+
+.aparte .close {
+	font-size: 0.9rem;
+	margin-bottom: -1rem !important;
+}
+
+.close {
+	font-size: 1rem;
+}
+
+.fas {
+    color: rgb(64, 64, 64);
+    padding-left: 0.5rem;
+}
+
+h3 .fas {
+	font-size: 1rem;
 }

@@ -9,6 +9,18 @@ $(document).ready(function(){
 		}
 	});
 
+
+   $(".close[data-toggle]").on('click', function(){
+       	
+       	var $target = $(this).attr("aria-controls")
+       	var $caret = $("a[aria-controls="+$target+"] > i")
+       	if ($caret.hasClass("fas fa-caret-up")) {
+    		$caret.attr("class", "fas fa-caret-down")
+		} else { 
+    		$caret.attr("class", "fas fa-caret-up")
+		}
+	});
+
 });
 
 
