@@ -3,4 +3,7 @@ layout: default
 title: About
 ---
 
-<span class="d-flex justify-content-center" style="color: rgb(220, 220, 220);"><i class="fas fa-ghost"></i></span>
+I am currently a PhD student in the field of machine listening.  
+I blog occasionaly to make my ideas clearer about various deep learning topics.
+
+You can contact me [here](mailto:doras@ircam.fr).  
