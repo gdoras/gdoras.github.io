@@ -1,0 +1,13 @@
+
+body {
+  counter-reset: figures;
+}
+
+
+figure figcaption {
+  counter-increment: figures;
+}
+
+figure figcaption:before {
+  content: 'Fig. ' counter(figures) ' - ';
+}
