@@ -1,0 +1,16 @@
+---
+layout: default
+title: Topics
+---
+
+
+
+<ul class="list-group list-group-flush">
+{% for topic in site.topics %}
+<li class="list-group-item">
+	<a href="{{ topic.url }}">{{ topic.title }}</a>
+<p>{{ topic.abstract }}</p>
+</li>
+{% endfor %}
+</ul>
+
