@@ -20,23 +20,23 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
 <div class="tab-content" id="myTabContent">
   <div class="tab-pane fade show active" id="shs_5" role="tabpanel" aria-labelledby="home-tab">
       
-      <br/>
-      
+      <p class="mt-3">
       This dataset includes 7460 original works. Each work has a minimum of five covers, for a total of 62311 tracks (i.e. 8.4 covers per work).
-      
+      </p>
+      <p>
       We provide here the dominant melody and the multi-pitch representations of these tracks, extracted by our
       model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.
-      
-      <br/>
-      
-      <ul class="list-group mt-3">
+      </p>
+
+      <ul class="list-group mt-3 mb-3">
         <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/examples.txt">Examples list</a></li>
         <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/f0_cqts_rescaled_3_octaves.tar">Dominant melody representations</a> (7.6G)</li>
         <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/multi_f0_cqts_rescaled_5_octaves.tar">Multi-pitch representations</a> (13G)</li>
       </ul>
       
-      <br/>
+      <p>
       If you use this dataset, please cite our related <a href="https://www.researchgate.net/publication/334193298_Cover_Detection_using_Dominant_Melody_Embeddings">work</a>:
+      </p>
       
       <pre>
       @article{doras2019cover,
@@ -49,20 +49,23 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
   </div>
   <div class="tab-pane fade" id="shs_4" role="tabpanel" aria-labelledby="profile-tab">
       
-      <br/>
       
+      <p class="mt-3">
       This dataset includes 20000 original works. Each work has a maximum of four covers, for a total of 49000 tracks (i.e. 2.5 covers per work).
+      </p>
       
-      <br/>
-      
+      <p>
       We will provide here the dominant melody and the multi-pitch representations of these tracks, extracted by our
       model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.
+      </p>
       
-      <br/>
-      
+      <p>
       Coming soon.
+      </p>
       
-      If you're interested about the use of this dataset, please check our related <a href="https://www.researchgate.net/publication/334193298_Cover_Detection_using_Dominant_Melody_Embeddings">work</a>:
+      <p>
+      If you're interested about the use of this dataset, please check our related <a href="https://www.researchgate.net/publication/334193298_Cover_Detection_using_Dominant_Melody_Embeddings">work</a>.
+      </p>
       
   </div>
 </div>
