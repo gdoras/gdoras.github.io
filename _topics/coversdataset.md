@@ -22,7 +22,7 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
       
       <br/>
       
-      This dataset includes 7460 original works. Each work has a minimum of five covers, for a total of 62311 tracks.
+      This dataset includes 7460 original works. Each work has a minimum of five covers, for a total of 62311 tracks (i.e. 8.4 covers per work).
       
       We provide here the dominant melody and the multi-pitch representations of these tracks, extracted by our
       model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.
@@ -53,9 +53,12 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
       
       This dataset includes 20000 original works. Each work has a maximum of four covers, for a total of 49000 tracks (i.e. 2.5 covers per work).
       
+      <br/>
+      
       We will provide here the dominant melody and the multi-pitch representations of these tracks, extracted by our
       model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.
       
+      <br/>
       
       Coming soon.
       
