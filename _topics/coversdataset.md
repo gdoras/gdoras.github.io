@@ -5,9 +5,68 @@ title: CoversDataset
 abstract: A dataset to train and test cover detection models.
 ---
 
+These datasets have been built with the SecondHandSongs <a href='http://secondhandsongs.com'>api</a>.
 
 
-Coming soon.
+<ul class="nav nav-tabs" id="myTab" role="tablist">
+  <li class="nav-item">
+    <a class="nav-link active" id="shs_5-tab" data-toggle="tab" href="#shs_5" role="tab" aria-controls="shs_5" aria-selected="true">$\mathcal{D}_{5+}$</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" id="shs_4-tab" data-toggle="tab" href="#shs_4" role="tab" aria-controls="shs_4" aria-selected="false">$\mathcal{D}_{4-}$</a>
+  </li>
+
+</ul>
+<div class="tab-content" id="myTabContent">
+  <div class="tab-pane fade show active" id="shs_5" role="tabpanel" aria-labelledby="home-tab">
+      
+      <br/>
+      
+      This dataset includes 7460 original works. Each work has a minimum of five covers, for a total of 62311 tracks.
+      
+      We provide here the dominant melody and the multi-pitch representations of these tracks, extracted by our
+      model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.
+      
+      <br/>
+      
+      <ul class="list-group mt-3">
+        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/examples.txt">Examples list</a></li>
+        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/f0_cqts_rescaled_3_octaves.tar">Dominant melody representations</a> (7.6G)</li>
+        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/multi_f0_cqts_rescaled_5_octaves.tar">Multi-pitch representations</a> (13G)</li>
+      </ul>
+      
+      <br/>
+      If you use this dataset, please cite our related <a href="https://www.researchgate.net/publication/334193298_Cover_Detection_using_Dominant_Melody_Embeddings">work</a>:
+      
+      <pre>
+      @article{doras2019cover,
+        title={Cover detection using dominant melody embeddings},
+        author={Doras, Guillaume and Peeters, Geoffroy},
+        booktitle={Proceedings of ISMIR(International Society of Music Information Retrieval)},
+        year={2019}
+      }
+      </pre>
+  </div>
+  <div class="tab-pane fade" id="shs_4" role="tabpanel" aria-labelledby="profile-tab">
+      
+      <br/>
+      
+      This dataset includes 20000 original works. Each work has a maximum of four covers, for a total of 49000 tracks (i.e. 2.5 covers per work).
+      
+      We will provide here the dominant melody and the multi-pitch representations of these tracks, extracted by our
+      model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.
+      
+      
+      Coming soon.
+      
+      If you're interested about the use of this dataset, please check our related <a href="https://www.researchgate.net/publication/334193298_Cover_Detection_using_Dominant_Melody_Embeddings">work</a>:
+      
+  </div>
+</div>
+
+
+
+
 
 
 
