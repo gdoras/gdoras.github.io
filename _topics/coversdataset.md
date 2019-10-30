@@ -64,7 +64,7 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
       </p>
       
       <p>
-      If you're interested about the use of this dataset, please check our related <a href="https://www.researchgate.net/publication/334193298_Cover_Detection_using_Dominant_Melody_Embeddings">work</a>.
+      If you're interested about the use of this dataset, please check our related <a href="https://www.researchgate.net/publication/https://www.researchgate.net/publication/336735460_A_Prototypical_Triplet_Loss_for_Cover_Detection">work</a>.
       </p>
       
   </div>
