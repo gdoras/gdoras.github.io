@@ -26,7 +26,17 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
       <p>
       We provide here the dominant melody and the multi-pitch representations of these tracks, extracted by our
       model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.
+      
       </p>
+      
+      <p>
+      Each representation has been trimmed to 3 (resp. 5) octaves around the mean pitch value for the
+      dominant melody (resp. multi-pitch), and only the first 180 seconds are kept. Each representation
+      has then been downsampled to a lower resolution, $36 \times 1024$ for dominant melody, and $60 \times 1024$ for
+      multi-pich. For more details about this processing, please refer to this <a href="https://www.researchgate.net/publication/334193298_Cover_Detection_using_Dominant_Melody_Embeddings">paper</a>.
+      </p>
+      
+
 
       <ul class="list-group mt-3 mb-3">
         <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/examples.txt">Examples list</a></li>
@@ -34,6 +44,12 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
         <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/multi_f0_cqts_rescaled_5_octaves.tar">Multi-pitch representations</a> (13G)</li>
       </ul>
       
+      <p>
+        Each row in the <code>examples.txt</code> file indicates the work label, followed by its cover track labels, separated by space.
+        The corresponding dominant melody representation files are named as <code>track_label.f0_cqt.npy</code>,
+        and the corresponding multi-pitch representation files are named as <code>track_label.multi_f0_cqt.npy</code>
+      </p>
+            
       <p>
       If you use this dataset, please cite our related <a href="https://www.researchgate.net/publication/334193298_Cover_Detection_using_Dominant_Melody_Embeddings">work</a>:
       </p>
@@ -64,7 +80,7 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
       </p>
       
       <p>
-      If you're interested about the use of this dataset, please check our related <a href="https://www.researchgate.net/publication/334193298_Cover_Detection_using_Dominant_Melody_Embeddings">work</a>.
+      If you're interested about the use of this dataset, please check our related <a href="https://www.researchgate.net/publication/336735460_A_Prototypical_Triplet_Loss_for_Cover_Detection">work</a>.
       </p>
       
   </div>
