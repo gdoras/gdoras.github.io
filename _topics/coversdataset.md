@@ -21,7 +21,7 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
   <div class="tab-pane fade show active" id="shs_5" role="tabpanel" aria-labelledby="home-tab">
       
       <p class="mt-3">
-      This dataset includes 7460 original works. Each work has a minimum of five covers, for a total of 62311 tracks (i.e. 8.4 covers per work).
+      This dataset includes 7460 original works. Each work has a minimum of five covers, for a total of 62311 tracks (i.e. 8.4 covers per work in average).
       </p>
       <p>
       We provide here the dominant melody and the multi-pitch representations of these tracks, extracted by our
@@ -40,7 +40,7 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
 
 
       <ul class="list-group mt-3 mb-3">
-        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/examples.txt">Examples list</a></li>
+        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/examples.csv">Examples list</a></li>
         <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/f0_cqts_rescaled_3_octaves.tar">Dominant melody representations</a> (7.6G)</li>
         <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/multi_f0_cqts_rescaled_5_octaves.tar">Multi-pitch representations</a> (13G)</li>
         <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/cpcp_1800x23.tar">Crema PCP representations</a> (5G)</li>
@@ -70,20 +70,35 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
       
       
       <p class="mt-3">
-      This dataset includes 20000 original works. Each work has a maximum of four covers, for a total of 49000 tracks (i.e. 2.5 covers per work).
+      This dataset includes 19445 original works. Each work has a maximum of four covers, for a total of 48483 tracks 
+      (i.e. 2.5 covers per work in average). It is totally disjoint from $\mathcal{D}_{5+}$.
+      </p>
+      
+      <p>It is meant to be a more realistic dataset than $\mathcal{D}_{5+}$, because most songs in real-life audio 
+      corpora have at most 2 or 3 covers, and we use it as a test set.
       </p>
       
       <p>
-      We will provide here the dominant melody and the multi-pitch representations of these tracks, extracted by our
-      model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.
+      We provide here the dominant melody and the multi-pitch representations of these tracks, extracted by our
+      model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.<br>
       </p>
+                
+      <p>
+      Each representation has been trimmed to 3 (resp. 5) octaves around the mean pitch value for the
+      dominant melody (resp. multi-pitch), and only the first 180 seconds are kept. Each representation
+      has then been downsampled to a lower resolution, $36 \times 1024$ for dominant melody, $60 \times 1024$ for
+      multi-pich. For more details about this processing, please refer to this <a href="https://www.researchgate.net/publication/334193298_Cover_Detection_using_Dominant_Melody_Embeddings">paper</a>.
+      </p>
+          
+      <ul class="list-group mt-3 mb-3">
+              <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/examples.csv">Examples list</a></li>
+              <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/f0_cqts_1024x36.tar">Dominant melody representations</a> (7.6G)</li>
+              <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/multif0_cqts_1024x60.tar">Multi-pitch representations</a> (13G)</li>
+              <!--li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/cpcp_1800x23.tar">Crema PCP representations</a> (5G)</li-->
+      </ul>
       
       <p>
-      Coming soon.
-      </p>
-      
-      <p>
-      If you're interested about the use of this dataset, please check our related <a href="https://www.researchgate.net/publication/336735460_A_Prototypical_Triplet_Loss_for_Cover_Detection">work</a>.
+      If you use of this dataset, please cite our related <a href="https://www.researchgate.net/publication/336735460_A_Prototypical_Triplet_Loss_for_Cover_Detection">work</a>.
       </p>
       
   </div>
