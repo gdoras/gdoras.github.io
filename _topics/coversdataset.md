@@ -92,8 +92,8 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
           
       <ul class="list-group mt-3 mb-3">
               <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/examples.csv">Examples list</a></li>
-              <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/f0_cqts_1024x36.tar">Dominant melody representations</a> (7.6G)</li>
-              <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/multif0_cqts_1024x60.tar">Multi-pitch representations</a> (13G)</li>
+              <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/f0_cqts_1024x36.tar">Dominant melody representations</a> (5.9G)</li>
+              <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/multif0_cqts_1024x60.tar">Multi-pitch representations</a> (9.8G)</li>
               <!--li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/cpcp_1800x23.tar">Crema PCP representations</a> (5G)</li-->
       </ul>
       
