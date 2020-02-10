@@ -10,10 +10,10 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
 
 <ul class="nav nav-tabs" id="myTab" role="tablist">
   <li class="nav-item">
-    <a class="nav-link active" id="shs_5-tab" data-toggle="tab" href="#shs_5" role="tab" aria-controls="shs_5" aria-selected="true">$\mathcal{D}_{5+}$</a>
+    <a class="nav-link active" id="shs_5-tab" data-toggle="tab" href="#shs_5" role="tab" aria-controls="shs_5" aria-selected="true">SHS$_{5+}$</a>
   </li>
   <li class="nav-item">
-    <a class="nav-link" id="shs_4-tab" data-toggle="tab" href="#shs_4" role="tab" aria-controls="shs_4" aria-selected="false">$\mathcal{D}_{4-}$</a>
+    <a class="nav-link" id="shs_4-tab" data-toggle="tab" href="#shs_4" role="tab" aria-controls="shs_4" aria-selected="false">SHS$_{4-}$</a>
   </li>
 
 </ul>
@@ -71,10 +71,10 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
       
       <p class="mt-3">
       This dataset includes 19445 original works. Each work has a maximum of four covers, for a total of 48483 tracks 
-      (i.e. 2.5 covers per work in average). It is totally disjoint from $\mathcal{D}_{5+}$.
+      (i.e. 2.5 covers per work in average). It is totally disjoint from SHS$_{5+}$.
       </p>
       
-      <p>It is meant to be a more realistic dataset than $\mathcal{D}_{5+}$, because most songs in real-life audio 
+      <p>It is meant to be a more realistic dataset than SHS$_{5+}$, because most songs in real-life audio 
       corpora have at most 2 or 3 covers, and we use it as a test set.
       </p>
       
