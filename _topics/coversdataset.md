@@ -24,47 +24,64 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
       This dataset includes 7460 original works. Each work has a minimum of five covers, for a total of 62311 tracks (i.e. 8.4 covers per work in average).
       </p>
       <p>
-      We provide here the dominant melody and the multi-pitch representations of these tracks, extracted by our
-      model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.<br>
-      We also provide here the Crema PCP representations of these tracks, extracted with B. McFee's <a href="https://github.com/bmcfee/crema">model</a> 
-      described <a href="https://bmcfee.github.io/papers/ismir2017_chord.pdf">here</a>.
+      We provide here for each track a full spectral representation (the Constant-Q Transform, CQT), two melodic 
+      representations (dominant melody and multi-pitch) and two harmonic representations (plain Pitch Class Profile, PCP
+      and crema-Pitch Class Profile, crema-PCP).
+      
+      The CQT and the PCP have been computed with the Librosa v.0.7.1 <a href="https://librosa.github.io/librosa/">library</a>.
+      The dominant melody and the multi-pitch were obtained using our model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.<br>
+      The crema-PCP was obtained with B. McFee's <a href="https://github.com/bmcfee/crema">model</a> described 
+      <a href="https://bmcfee.github.io/papers/ismir2017_chord.pdf">here</a>.
       </p>
       
       <p>
-      Each representation has been trimmed to 3 (resp. 5) octaves around the mean pitch value for the
-      dominant melody (resp. multi-pitch), and only the first 180 seconds are kept. Each representation
-      has then been downsampled to a lower resolution, $36 \times 1024$ for dominant melody, $60 \times 1024$ for
-      multi-pich. For more details about this processing, please refer to this <a href="https://www.researchgate.net/publication/334193298_Cover_Detection_using_Dominant_Melody_Embeddings">paper</a>.
+      Each representation spans the first 3 minutes audio of each track (shorter tracks are zero-padded), for a final temporal 
+      resolution of 93ms per frame and a final frequency resolution is one bin per semi-tone. For the dominant melody,
+      only the 3 octaves around the mean pitch have been kept (see <a href="http://archives.ismir.net/ismir2019/paper/000010.pdf>paper</a> for more details).
+      
+      The PCP and the CQT have been log-compressed and trimmed at -80dB. All features have been globally normalized between [0,1].
       </p>
       
-
-
       <ul class="list-group mt-3 mb-3">
         <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/examples.csv">Examples list</a></li>
-        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/f0_cqts_rescaled_3_octaves.tar">Dominant melody representations</a> (7.6G)</li>
-        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/multi_f0_cqts_rescaled_5_octaves.tar">Multi-pitch representations</a> (13G)</li>
-        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/cpcp_1800x23.tar">Crema PCP representations</a> (5G)</li>
+        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/cqts_padded_1937x72.tar.gz">CQT representations</a> (26G)</li>
+        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/f0_cqts_padded_1937x36.tar.gz">Dominant melody representations</a> (13G)</li>
+        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/multif0_cqts_padded_1937x36.tar.gz">Multi-pitch representations</a> (27G)</li>
+        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/pcp_padded_1937x36.tar.gz">PCP representations</a> (5G)</li>
+        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/cpcp_padded_1937x36.tar.gz">Crema PCP representations</a> (5G)</li>
       </ul>
       
       <p>
-        Each row in the <code>examples.txt</code> file indicates the work label, followed by its cover track labels, separated by space.
-        The corresponding dominant melody representation files are named as <code>track_label.f0_cqt.npy</code>,
-        and the corresponding multi-pitch representation files are named as <code>track_label.multi_f0_cqt.npy</code>, while
-        the corresponding CPCP representation files are named as <code>track_label.crema.npy</code>
+        Each row in the <code>examples.csv</code> file indicates the work label, followed by its cover track labels.
+        Each corresponding representation files is named as <code>track_label.ext</code>, where <i>ext</i> is 
+        <i>cqt.npz</i>, <i>f0_cqt.npy</i>, <i>multif0_cqt.npz</i>, <i>pcp.npy</i>, <i>cpcp.npy</i> for the CQT, 
+        dominant melody, multi-pitch, PCP and crema-PCP, respectively.
       </p>
             
       <p>
-      If you use this dataset, please cite our related <a href="https://www.researchgate.net/publication/334193298_Cover_Detection_using_Dominant_Melody_Embeddings">work</a>:
+      If you use this dataset, please cite our related works about cover detection using  
+      <a href="http://archives.ismir.net/ismir2019/paper/000010.pdf">dominant melody</a>
+      and <a href="https://arxiv.org/pdf/1910.09862.pdf">multi-pitch</a> representations:
       </p>
       
       <pre>
-      @article{doras2019cover,
+      @inproceedings{doras2019cover,
         title={Cover detection using dominant melody embeddings},
         author={Doras, Guillaume and Peeters, Geoffroy},
         booktitle={Proceedings of ISMIR(International Society of Music Information Retrieval)},
         year={2019}
       }
       </pre>
+      
+     <pre>
+        @inproceedings{doras2020prototypical,
+          title={A Prototypical Triplet Loss for Cover Detection},
+          author={Doras, Guillaume and Peeters, Geoffroy},
+          booktitle={ICASSP 2020-2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+          year={2020},
+          organization={IEEE}
+        }
+       </pre>
   </div>
   <div class="tab-pane fade" id="shs_4" role="tabpanel" aria-labelledby="profile-tab">
       
@@ -79,27 +96,56 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
       </p>
       
       <p>
-      We provide here the dominant melody and the multi-pitch representations of these tracks, extracted by our
-      model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.<br>
-      </p>
-                
-      <p>
-      Each representation has been trimmed to 3 (resp. 5) octaves around the mean pitch value for the
-      dominant melody (resp. multi-pitch), and only the first 180 seconds are kept. Each representation
-      has then been downsampled to a lower resolution, $36 \times 1024$ for dominant melody, $60 \times 1024$ for
-      multi-pich. For more details about this processing, please refer to this <a href="https://www.researchgate.net/publication/334193298_Cover_Detection_using_Dominant_Melody_Embeddings">paper</a>.
-      </p>
+        We provide here for each track a full spectral representation (the Constant-Q Transform, CQT), two melodic 
+        representations (dominant melody and multi-pitch) and two harmonic representations (plain Pitch Class Profile, PCP
+        and crema-Pitch Class Profile, crema-PCP).
+        
+        The CQT and the PCP have been computed with the Librosa v.0.7.1 <a href="https://librosa.github.io/librosa/">library</a>.
+        The dominant melody and the multi-pitch were obtained using our model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.<br>
+        The crema-PCP was obtained with B. McFee's <a href="https://github.com/bmcfee/crema">model</a> described 
+        <a href="https://bmcfee.github.io/papers/ismir2017_chord.pdf">here</a>.
+       </p>
           
       <ul class="list-group mt-3 mb-3">
               <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/examples.csv">Examples list</a></li>
-              <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/f0_cqts_1024x36.tar.gz">Dominant melody representations</a> (5.9G)</li>
-              <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/multif0_cqts_1024x60.tar">Multi-pitch representations</a> (9.8G)</li>
-              <!--li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/cpcp_1800x23.tar">Crema PCP representations</a> (5G)</li-->
+              <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/cqts_padded_1937x72.tar.gz">CQT representations</a> (20G)</li>
+              <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/f0_cqts_padded_1937x36.tar.gz">Dominant melody representations</a> (10G)</li>
+              <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/multif0_cqts_padded_1937x36.tar.gz">Multi-pitch representations</a> (21G)</li>
+              <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/pcp_padded_1937x36.tar.gz">PCP representations</a> (4G)</li>
+              <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/cpcp_padded_1937x36.tar.gz">Crema PCP representations</a> (4G)</li>
       </ul>
       
       <p>
-      If you use of this dataset, please cite our related <a href="https://www.researchgate.net/publication/336735460_A_Prototypical_Triplet_Loss_for_Cover_Detection">work</a>.
-      </p>
+              Each row in the <code>examples.csv</code> file indicates the work label, followed by its cover track labels.
+              Each corresponding representation files is named as <code>track_label.ext</code>, where <i>ext</i> is 
+              <i>cqt.npz</i>, <i>f0_cqt.npy</i>, <i>multif0_cqt.npz</i>, <i>pcp.npy</i>, <i>cpcp.npy</i> for the CQT, 
+              dominant melody, multi-pitch, PCP and crema-PCP, respectively.
+            </p>
+                  
+            <p>
+            If you use this dataset, please cite our related works about cover detection using  
+            <a href="http://archives.ismir.net/ismir2019/paper/000010.pdf">dominant melody</a>
+            and <a href="https://arxiv.org/pdf/1910.09862.pdf">multi-pitch</a> representations:
+            </p>
+            
+            <pre>
+            @inproceedings{doras2019cover,
+              title={Cover detection using dominant melody embeddings},
+              author={Doras, Guillaume and Peeters, Geoffroy},
+              booktitle={Proceedings of ISMIR(International Society of Music Information Retrieval)},
+              year={2019}
+            }
+            </pre>
+            
+           <pre>
+              @inproceedings{doras2020prototypical,
+                title={A Prototypical Triplet Loss for Cover Detection},
+                author={Doras, Guillaume and Peeters, Geoffroy},
+                booktitle={ICASSP 2020-2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+                year={2020},
+                organization={IEEE}
+              }
+             </pre>
       
   </div>
 </div>
