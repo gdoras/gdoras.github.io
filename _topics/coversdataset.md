@@ -110,29 +110,29 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
         </p>
               
         <p>
-        If you use this dataset, please cite our related works about cover detection using  
+        If you use these datasets, please cite our related works about cover detection using  
         <a href="http://archives.ismir.net/ismir2019/paper/000010.pdf">dominant melody</a>
         and <a href="https://arxiv.org/pdf/1910.09862.pdf">multi-pitch</a> representations:
         </p>
         
         <pre>
         @inproceedings{doras2019cover,
-          title={Cover detection using dominant melody embeddings},
-          author={Doras, Guillaume and Peeters, Geoffroy},
-          booktitle={Proceedings of ISMIR(International Society of Music Information Retrieval)},
-          year={2019}
+            title={Cover Detection using Dominant Melody Embeddings},
+            author={Doras, Guillaume and Peeters, Geoffroy},
+            booktitle={Proceedings of ISMIR (International Society of Music Information Retrieval)},
+            year={2019}
         }
         </pre>
         
        <pre>
-          @inproceedings{doras2020prototypical,
+       @inproceedings{doras2020prototypical,
             title={A Prototypical Triplet Loss for Cover Detection},
             author={Doras, Guillaume and Peeters, Geoffroy},
             booktitle={ICASSP 2020-2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
             year={2020},
             organization={IEEE}
-          }
-         </pre>
+        }
+        </pre>
          
 </div>
 
