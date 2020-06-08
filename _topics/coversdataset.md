@@ -51,37 +51,7 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
         <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/cpcp_padded_1937x36.tar.gz">Crema PCP representations</a> (5G)</li>
       </ul>
       
-      <p>
-        Each row in the <code>examples.csv</code> file indicates the work label, followed by its cover track labels.
-        Each corresponding representation files is named as <code>track_label.ext</code>, where <i>ext</i> is 
-        <i>cqt.npz</i>, <i>f0_cqt.npy</i>, <i>multif0_cqt.npz</i>, <i>pcp.npy</i>, <i>cpcp.npy</i> for the CQT, 
-        dominant melody, multi-pitch, PCP and crema-PCP, respectively.
-      </p>
-            
-      <p>
-      If you use this dataset, please cite our related works about cover detection using  
-      <a href="http://archives.ismir.net/ismir2019/paper/000010.pdf">dominant melody</a>
-      and <a href="https://arxiv.org/pdf/1910.09862.pdf">multi-pitch</a> representations:
-      </p>
       
-      <pre>
-      @inproceedings{doras2019cover,
-        title={Cover detection using dominant melody embeddings},
-        author={Doras, Guillaume and Peeters, Geoffroy},
-        booktitle={Proceedings of ISMIR(International Society of Music Information Retrieval)},
-        year={2019}
-      }
-      </pre>
-      
-     <pre>
-        @inproceedings{doras2020prototypical,
-          title={A Prototypical Triplet Loss for Cover Detection},
-          author={Doras, Guillaume and Peeters, Geoffroy},
-          booktitle={ICASSP 2020-2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
-          year={2020},
-          organization={IEEE}
-        }
-       </pre>
   </div>
   <div class="tab-pane fade" id="shs_4" role="tabpanel" aria-labelledby="profile-tab">
       
@@ -129,33 +99,41 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
               <i>cqt.npz</i>, <i>f0_cqt.npy</i>, <i>multif0_cqt.npz</i>, <i>pcp.npy</i>, <i>cpcp.npy</i> for the CQT, 
               dominant melody, multi-pitch, PCP and crema-PCP, respectively.
             </p>
-                  
-            <p>
-            If you use this dataset, please cite our related works about cover detection using  
-            <a href="http://archives.ismir.net/ismir2019/paper/000010.pdf">dominant melody</a>
-            and <a href="https://arxiv.org/pdf/1910.09862.pdf">multi-pitch</a> representations:
-            </p>
-            
-            <pre>
-            @inproceedings{doras2019cover,
-              title={Cover detection using dominant melody embeddings},
-              author={Doras, Guillaume and Peeters, Geoffroy},
-              booktitle={Proceedings of ISMIR(International Society of Music Information Retrieval)},
-              year={2019}
-            }
-            </pre>
-            
-           <pre>
-              @inproceedings{doras2020prototypical,
-                title={A Prototypical Triplet Loss for Cover Detection},
-                author={Doras, Guillaume and Peeters, Geoffroy},
-                booktitle={ICASSP 2020-2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
-                year={2020},
-                organization={IEEE}
-              }
-             </pre>
-      
+                 
   </div>
+  
+  <p>
+          Each row in the <code>examples.csv</code> file indicates the work label, followed by its cover track labels.
+          Each corresponding representation files is named as <code>track_label.ext</code>, where <i>ext</i> is 
+          <i>cqt.npz</i>, <i>f0_cqt.npy</i>, <i>multif0_cqt.npz</i>, <i>pcp.npy</i>, <i>cpcp.npy</i> for the CQT, 
+          dominant melody, multi-pitch, PCP and crema-PCP, respectively.
+        </p>
+              
+        <p>
+        If you use this dataset, please cite our related works about cover detection using  
+        <a href="http://archives.ismir.net/ismir2019/paper/000010.pdf">dominant melody</a>
+        and <a href="https://arxiv.org/pdf/1910.09862.pdf">multi-pitch</a> representations:
+        </p>
+        
+        <pre>
+        @inproceedings{doras2019cover,
+          title={Cover detection using dominant melody embeddings},
+          author={Doras, Guillaume and Peeters, Geoffroy},
+          booktitle={Proceedings of ISMIR(International Society of Music Information Retrieval)},
+          year={2019}
+        }
+        </pre>
+        
+       <pre>
+          @inproceedings{doras2020prototypical,
+            title={A Prototypical Triplet Loss for Cover Detection},
+            author={Doras, Guillaume and Peeters, Geoffroy},
+            booktitle={ICASSP 2020-2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+            year={2020},
+            organization={IEEE}
+          }
+         </pre>
+         
 </div>
 
 
