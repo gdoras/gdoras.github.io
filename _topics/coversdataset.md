@@ -42,6 +42,23 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
       The PCP and the CQT have been log-compressed and trimmed at -80dB. All features have been globally normalized between [0,1].
       </p>
       
+      <table class="table">
+      <tbody>
+          <tr>
+            <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/examples.csv">Examples list</a></td>
+            <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/cqts_padded_1937x72.tar.gz">CQT representations</a> (26G)</td>
+            <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/f0_cqts_padded_1937x36.tar.gz">Dominant melody representations</a> (13G)</td>
+            <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/pcp_padded_1937x36.tar.gz">PCP representations</a> (5G)</td>
+          </tr>
+            <tr>
+              <td></td>
+              <td></td>
+              <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/multif0_cqts_padded_1937x36.tar.gz">Multi-pitch representations</a> (27G)</td>
+              <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/cpcp_padded_1937x36.tar.gz">Crema PCP representations</a> (5G)</td>
+            </tr>
+      <\tbody>
+      </table>
+            
       <ul class="list-group mt-3 mb-3">
         <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/examples.csv">Examples list</a></li>
         <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/cqts_padded_1937x72.tar.gz">CQT representations</a> (26G)</li>
