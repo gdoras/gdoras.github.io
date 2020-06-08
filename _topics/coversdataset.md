@@ -26,7 +26,7 @@ only the 3 octaves around the mean pitch have been kept (see <a href="http://arc
 The PCP and the CQT have been log-compressed and trimmed at -80dB. All features have been globally normalized between [0,1].
 </p>
     
-<ul class="nav nav-tabs" id="myTab" role="tablist">
+<ul class="nav nav-pills" id="myTab" role="tablist">
   <li class="nav-item">
     <a class="nav-link active" id="shs_5-tab" data-toggle="tab" href="#shs_5" role="tab" aria-controls="shs_5" aria-selected="true">SHS$_{5+}$</a>
   </li>
