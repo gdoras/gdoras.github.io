@@ -60,17 +60,7 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
             </tr>
       </tbody>
       </table>
-            
-      <ul class="list-group mt-3 mb-3">
-        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/examples.csv">Examples list</a></li>
-        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/cqts_padded_1937x72.tar.gz">CQT representations</a> (26G)</li>
-        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/f0_cqts_padded_1937x36.tar.gz">Dominant melody representations</a> (13G)</li>
-        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/multif0_cqts_padded_1937x36.tar.gz">Multi-pitch representations</a> (27G)</li>
-        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/pcp_padded_1937x36.tar.gz">PCP representations</a> (5G)</li>
-        <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_5/cpcp_padded_1937x36.tar.gz">Crema PCP representations</a> (5G)</li>
-      </ul>
-      
-      
+                
   </div>
   <div class="tab-pane fade" id="shs_4" role="tabpanel" aria-labelledby="profile-tab">
   
@@ -82,15 +72,23 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
         <p>It is meant to be a more realistic dataset than SHS$_{5+}$, because most songs in real-life audio 
         corpora have at most 2 or 3 covers, and we use it as a test set.
         </p>
-             
-        <ul class="list-group mt-3 mb-3">
-                <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/examples.csv">Examples list</a></li>
-                <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/cqts_padded_1937x72.tar.gz">CQT representations</a> (20G)</li>
-                <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/f0_cqts_padded_1937x36.tar.gz">Dominant melody representations</a> (10G)</li>
-                <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/multif0_cqts_padded_1937x36.tar.gz">Multi-pitch representations</a> (21G)</li>
-                <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/pcp_padded_1937x36.tar.gz">PCP representations</a> (4G)</li>
-                <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/cpcp_padded_1937x36.tar.gz">Crema PCP representations</a> (4G)</li>
-        </ul>
+        
+          <table class="table">
+          <tbody>
+              <tr>
+                <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/examples.csv">Examples list</a></td>
+                <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/cqts_padded_1937x72.tar.gz">CQT representations</a> (20G)</td>
+                <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/f0_cqts_padded_1937x36.tar.gz">Dominant melody representations</a> (10G)</td>
+                <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/pcp_padded_1937x36.tar.gz">PCP representations</a> (4G)</td>
+              </tr>
+                <tr>
+                  <td></td>
+                  <td></td>
+                  <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/multif0_cqts_padded_1937x36.tar.gz">Multi-pitch representations</a> (21G)</td>
+                  <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/cpcp_padded_1937x36.tar.gz">Crema PCP representations</a> (4G)</td>
+                </tr>
+          </tbody>
+          </table>
                  
   </div>
   
