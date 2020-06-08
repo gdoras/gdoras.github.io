@@ -92,20 +92,13 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
               <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/pcp_padded_1937x36.tar.gz">PCP representations</a> (4G)</li>
               <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/cpcp_padded_1937x36.tar.gz">Crema PCP representations</a> (4G)</li>
       </ul>
-      
-      <p>
-              Each row in the <code>examples.csv</code> file indicates the work label, followed by its cover track labels.
-              Each corresponding representation files is named as <code>track_label.ext</code>, where <i>ext</i> is 
-              <i>cqt.npz</i>, <i>f0_cqt.npy</i>, <i>multif0_cqt.npz</i>, <i>pcp.npy</i>, <i>cpcp.npy</i> for the CQT, 
-              dominant melody, multi-pitch, PCP and crema-PCP, respectively.
-            </p>
                  
   </div>
   
-  <p>
+        <p>
           Each row in the <code>examples.csv</code> file indicates the work label, followed by its cover track labels.
-          Each corresponding representation files is named as <code>track_label.ext</code>, where <i>ext</i> is 
-          <i>cqt.npz</i>, <i>f0_cqt.npy</i>, <i>multif0_cqt.npz</i>, <i>pcp.npy</i>, <i>cpcp.npy</i> for the CQT, 
+          Each corresponding representation files is named as <code>track_label.ext</code>, where <code>ext</code> is 
+          <code>cqt.npz</code>, <code>f0_cqt.npy</code>, <code>multif0_cqt.npz</code>, <code>pcp.npy</code>, <code>cpcp.npy</code> for the CQT, 
           dominant melody, multi-pitch, PCP and crema-PCP, respectively.
         </p>
               
