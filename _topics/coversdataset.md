@@ -9,7 +9,7 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
 
 <p>
 We provide here for each track a full spectral representation (the Constant-Q Transform, CQT), two melodic 
-representations (dominant melody and multi-pitch) and two harmonic representations (plain Pitch Class Profile, PCP
+representations (dominant melody and multi-pitch) and two harmonic representations (plain Pitch Class Profile, PCP,
 and crema-Pitch Class Profile, crema-PCP).
 
 The CQT and the PCP have been computed with the Librosa v.0.7.1 <a href="https://librosa.github.io/librosa/">library</a>.
@@ -20,7 +20,7 @@ The crema-PCP was obtained with B. McFee's <a href="https://github.com/bmcfee/cr
 
 <p>
 Each representation spans the first 3 minutes audio of each track (shorter tracks are zero-padded), for a final temporal 
-resolution of 93ms per frame and a final frequency resolution is one bin per semi-tone. For the dominant melody,
+resolution of 93ms per frame and a final frequency resolution of one bin per semi-tone. For the dominant melody,
 only the 3 octaves around the mean pitch have been kept (see <a href="http://archives.ismir.net/ismir2019/paper/000010.pdf">paper</a> for more details).
 
 The PCP and the CQT have been log-compressed and trimmed at -80dB. All features have been globally normalized between [0,1].
@@ -65,11 +65,9 @@ The PCP and the CQT have been log-compressed and trimmed at -80dB. All features 
   
         <p class="mt-3">
         This dataset includes 19445 original works. Each work has a maximum of four covers, for a total of 48483 tracks 
-        (i.e. 2.5 covers per work in average). It is totally disjoint from SHS$_{5+}$.
-        </p>
-        
-        <p>It is meant to be a more realistic dataset than SHS$_{5+}$, because most songs in real-life audio 
-        corpora have at most 2 or 3 covers, and we use it as a test set.
+        (i.e. 2.5 covers per work in average). It is totally disjoint from SHS$_{5+}$. It is meant to be a more realistic 
+        dataset than SHS$_{5+}$, because most songs in real-life audio corpora have at most 2 or 3 covers, 
+        and we use it as a test set.
         </p>
         
           <table class="table">
