@@ -18,28 +18,30 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
 
 </ul>
 <div class="tab-content" id="myTabContent">
+
+    <p>
+    We provide here for each track a full spectral representation (the Constant-Q Transform, CQT), two melodic 
+    representations (dominant melody and multi-pitch) and two harmonic representations (plain Pitch Class Profile, PCP
+    and crema-Pitch Class Profile, crema-PCP).
+    
+    The CQT and the PCP have been computed with the Librosa v.0.7.1 <a href="https://librosa.github.io/librosa/">library</a>.
+    The dominant melody and the multi-pitch were obtained using our model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.
+    The crema-PCP was obtained with B. McFee's <a href="https://github.com/bmcfee/crema">model</a> described 
+    <a href="https://bmcfee.github.io/papers/ismir2017_chord.pdf">here</a>.
+    </p>
+    
+    <p>
+    Each representation spans the first 3 minutes audio of each track (shorter tracks are zero-padded), for a final temporal 
+    resolution of 93ms per frame and a final frequency resolution is one bin per semi-tone. For the dominant melody,
+    only the 3 octaves around the mean pitch have been kept (see <a href="http://archives.ismir.net/ismir2019/paper/000010.pdf">paper</a> for more details).
+    
+    The PCP and the CQT have been log-compressed and trimmed at -80dB. All features have been globally normalized between [0,1].
+    </p>
+        
   <div class="tab-pane fade show active" id="shs_5" role="tabpanel" aria-labelledby="home-tab">
       
       <p class="mt-3">
       This dataset includes 7460 original works. Each work has a minimum of five covers, for a total of 62311 tracks (i.e. 8.4 covers per work in average).
-      </p>
-      <p>
-      We provide here for each track a full spectral representation (the Constant-Q Transform, CQT), two melodic 
-      representations (dominant melody and multi-pitch) and two harmonic representations (plain Pitch Class Profile, PCP
-      and crema-Pitch Class Profile, crema-PCP).
-      
-      The CQT and the PCP have been computed with the Librosa v.0.7.1 <a href="https://librosa.github.io/librosa/">library</a>.
-      The dominant melody and the multi-pitch were obtained using our model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.
-      The crema-PCP was obtained with B. McFee's <a href="https://github.com/bmcfee/crema">model</a> described 
-      <a href="https://bmcfee.github.io/papers/ismir2017_chord.pdf">here</a>.
-      </p>
-      
-      <p>
-      Each representation spans the first 3 minutes audio of each track (shorter tracks are zero-padded), for a final temporal 
-      resolution of 93ms per frame and a final frequency resolution is one bin per semi-tone. For the dominant melody,
-      only the 3 octaves around the mean pitch have been kept (see <a href="http://archives.ismir.net/ismir2019/paper/000010.pdf">paper</a> for more details).
-      
-      The PCP and the CQT have been log-compressed and trimmed at -80dB. All features have been globally normalized between [0,1].
       </p>
       
       <table class="table">
@@ -56,7 +58,7 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
               <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/multif0_cqts_padded_1937x36.tar.gz">Multi-pitch representations</a> (27G)</td>
               <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/cpcp_padded_1937x36.tar.gz">Crema PCP representations</a> (5G)</td>
             </tr>
-      <\tbody>
+      </tbody>
       </table>
             
       <ul class="list-group mt-3 mb-3">
@@ -80,26 +82,7 @@ These datasets have been built with the SecondHandSongs <a href='http://secondha
         <p>It is meant to be a more realistic dataset than SHS$_{5+}$, because most songs in real-life audio 
         corpora have at most 2 or 3 covers, and we use it as a test set.
         </p>
-        
-        <p>
-         We provide here for each track a full spectral representation (the Constant-Q Transform, CQT), two melodic 
-         representations (dominant melody and multi-pitch) and two harmonic representations (plain Pitch Class Profile, PCP
-         and crema-Pitch Class Profile, crema-PCP).
-          
-         As for SHS$_{5+}$, the CQT and the PCP have been computed with the Librosa v.0.7.1 <a href="https://librosa.github.io/librosa/">library</a>.
-         The dominant melody and the multi-pitch were obtained using our model described <a href="https://www.researchgate.net/publication/332434939_On_the_Use_of_U-Net_for_Dominant_Melody_Estimation_in_Polyphonic_Music">here</a>.
-         The crema-PCP was obtained with B. McFee's <a href="https://github.com/bmcfee/crema">model</a> described 
-         <a href="https://bmcfee.github.io/papers/ismir2017_chord.pdf">here</a>.
-         </p>
-         
-         <p>
-          As for SHS$_{5+}$, each representation spans the first 3 minutes audio of each track (shorter tracks are zero-padded), for a final temporal 
-          resolution of 93ms per frame and a final frequency resolution is one bin per semi-tone. For the dominant melody,
-          only the 3 octaves around the mean pitch have been kept (see <a href="http://archives.ismir.net/ismir2019/paper/000010.pdf">paper</a> for more details).
-           
-          The PCP and the CQT have been log-compressed and trimmed at -80dB. All features have been globally normalized between [0,1].
-          </p>
-            
+             
         <ul class="list-group mt-3 mb-3">
                 <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/examples.csv">Examples list</a></li>
                 <li class="list-group-item"><a href="http://datasets.ircam.fr/coversdataset/shs_4/cqts_padded_1937x72.tar.gz">CQT representations</a> (20G)</li>
