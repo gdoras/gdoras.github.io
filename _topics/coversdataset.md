@@ -6,7 +6,7 @@ abstract: A dataset to train and test cover detection models.
 ---
 
 
-## Presentation
+### Presentation
 
 These datasets have been built with the SecondHandSongs [api](http://secondhandsongs.com).
 
@@ -27,7 +27,7 @@ The PCP and the CQT have been log-compressed and trimmed at -80dB. All features 
   
 &nbsp;    
     
-## Training and test datasets
+### Training and test datasets
 
 There are two datasets: <span>SHS$_{5+}$</span> for training and <span>SHS$_{4-}$</span>.
 
@@ -103,7 +103,7 @@ dominant melody, multi-pitch, PCP and crema-PCP, respectively.
   
 &nbsp;  
     
-## Usage and license
+### Usage and license  
 
 The datasets are licensed under the [Academic Free License ("AFL") v. 3.0](https://opensource.org/licenses/AFL-3.0).
 
