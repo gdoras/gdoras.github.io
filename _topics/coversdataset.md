@@ -23,11 +23,13 @@ Each representation spans the first 3 minutes audio of each track (shorter track
 resolution of 93ms per frame and a final frequency resolution of one bin per semi-tone. For the dominant melody,
 only the 3 octaves around the mean pitch have been kept (see [paper](http://archives.ismir.net/ismir2019/paper/000010.pdf) for more details).
 
-The PCP and the CQT have been log-compressed and trimmed at -80dB. All features have been globally normalized between [0,1].
-
+The PCP and the CQT have been log-compressed and trimmed at -80dB. All features have been globally normalized between [0,1].    
+  
+&nbsp;    
+    
 ## Training and test datasets
 
-There are two datasets: SHS$_{5+}$ for training and SHS$_{4-}$.
+There are two datasets: <span>SHS$_{5+}$</span> for training and <span>SHS$_{4-}$</span>.
 
 <ul class="nav nav-pills" id="myTab" role="tablist">
   <li class="nav-item">
@@ -92,22 +94,24 @@ There are two datasets: SHS$_{5+}$ for training and SHS$_{4-}$.
   </div>    
 </div>
 
+&nbsp;
 
 Each row in the <code>examples.csv</code> file indicates the work label, followed by its cover track labels.
 Each corresponding representation files is named as <code>track_label.ext</code>, where <code>ext</code> is 
 <code>cqt.npz</code>, <code>f0_cqt.npy</code>, <code>multif0_cqt.npz</code>, <code>pcp.npy</code>, <code>cpcp.npy</code> for the CQT, 
 dominant melody, multi-pitch, PCP and crema-PCP, respectively.
-        
+  
+&nbsp;  
+    
 ## Usage and license
 
-The datasets are licensed under the [Academic Free License ("AFL") v. 3.0](https://opensource.org/licenses/AFL-3.0)
-
+The datasets are licensed under the [Academic Free License ("AFL") v. 3.0](https://opensource.org/licenses/AFL-3.0).
 
 If you use these datasets, please cite our related works about cover detection using [dominant melody](http://archives.ismir.net/ismir2019/paper/000010.pdf)
 and [multi-pitch](https://arxiv.org/pdf/1910.09862.pdf) representations:
 
 
-> @inproceedings{doras2019cover,
+>>> @inproceedings{doras2019cover,
     title={Cover Detection using Dominant Melody Embeddings},
     author={Doras, Guillaume and Peeters, Geoffroy},
     booktitle={Proceedings of ISMIR (International Society of Music Information Retrieval)},
@@ -115,7 +119,7 @@ and [multi-pitch](https://arxiv.org/pdf/1910.09862.pdf) representations:
 }
 
 
-> @inproceedings{doras2020prototypical,
+>>> @inproceedings{doras2020prototypical,
     title={A Prototypical Triplet Loss for Cover Detection},
     author={Doras, Guillaume and Peeters, Geoffroy},
     booktitle={ICASSP 2020-2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
