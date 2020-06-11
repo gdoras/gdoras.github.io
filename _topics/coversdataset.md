@@ -105,7 +105,7 @@ dominant melody, multi-pitch, PCP and crema-PCP, respectively.
     
 ### Usage and license  
 
-The datasets are licensed under the [Academic Free License ("AFL") v. 3.0](https://opensource.org/licenses/AFL-3.0).
+The datasets are licensed under the [Creative Commons Attribution Noncommercial License](http://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 If you use these datasets, please cite our related works about cover detection using [dominant melody](http://archives.ismir.net/ismir2019/paper/000010.pdf)
 and [multi-pitch](https://arxiv.org/pdf/1910.09862.pdf) representations:
