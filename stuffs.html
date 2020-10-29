@@ -1,0 +1,25 @@
+---
+layout: default
+title: Stuff
+---
+
+<div class='row'>
+    <div class="col-12 text-left">
+        <p>I have read and forgotten this stuff dozens of times, so I put it here once for good so that I don't have
+            to google it again.</p>
+    </div>
+    <!--div class="col-6 text-right">
+        <img class="rounded-circle pull-right " src="/assets/images/about/picture_guillaume.jpg" style="width:128px;height:128px;" alt="me"/>
+    </div-->
+</div>
+
+<ul class="list-group list-group-flush">
+    {% for stuff in site.stuffs %}
+    <li class="list-group-item">
+        <a href="{{ stuff.url }}">{{ stuff.title }}</a>
+        <p>{{ stuff.abstract }}</p>
+    </li>
+    {% endfor %}
+</ul>
+
+

@@ -6,3 +6,6 @@ collections:
   topics:
     output: true
     permalink: /:collection/:name
+  stuffs:
+    output: true
+    permalink: /:collection/:name
