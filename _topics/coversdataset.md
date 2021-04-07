@@ -53,13 +53,13 @@ There are two datasets: <span>SHS$_{5+}$</span> for training and <span>SHS$_{4-}
             <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/examples.csv">Examples list</a></td>
             <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/cqts_padded_1937x72.tar.gz">CQT representations</a> (26G)</td>
             <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/f0_cqts_padded_1937x36.tar.gz">Dominant melody representations</a> (13G)</td>
-            <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/pcp_padded_1937x36.tar.gz">PCP representations</a> (5G)</td>
+            <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/pcp_padded_1937x23.tar.gz">PCP representations</a> (5G)</td>
           </tr>
             <tr>
               <td></td>
               <td></td>
-              <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/multif0_cqts_padded_1937x36.tar.gz">Multi-pitch representations</a> (27G)</td>
-              <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/cpcp_padded_1937x36.tar.gz">Crema PCP representations</a> (5G)</td>
+              <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/multif0_cqts_padded_1937x72.tar.gz">Multi-pitch representations</a> (27G)</td>
+              <td><a href="http://datasets.ircam.fr/coversdataset/shs_5/cpcp_padded_1937x23.tar.gz">Crema PCP representations</a> (5G)</td>
             </tr>
       </tbody>
       </table>
@@ -80,13 +80,13 @@ There are two datasets: <span>SHS$_{5+}$</span> for training and <span>SHS$_{4-}
                 <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/examples.csv">Examples list</a></td>
                 <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/cqts_padded_1937x72.tar.gz">CQT representations</a> (20G)</td>
                 <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/f0_cqts_padded_1937x36.tar.gz">Dominant melody representations</a> (10G)</td>
-                <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/pcp_padded_1937x36.tar.gz">PCP representations</a> (4G)</td>
+                <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/pcp_padded_1937x23".tar.gz">PCP representations</a> (4G)</td>
               </tr>
                 <tr>
                   <td></td>
                   <td></td>
-                  <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/multif0_cqts_padded_1937x36.tar.gz">Multi-pitch representations</a> (21G)</td>
-                  <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/cpcp_padded_1937x36.tar.gz">Crema PCP representations</a> (4G)</td>
+                  <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/multif0_cqts_padded_1937x72.tar.gz">Multi-pitch representations</a> (21G)</td>
+                  <td><a href="http://datasets.ircam.fr/coversdataset/shs_4/cpcp_padded_1937x23.tar.gz">Crema PCP representations</a> (4G)</td>
                 </tr>
           </tbody>
           </table>
