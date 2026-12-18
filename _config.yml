@@ -3,6 +3,6 @@ markdown: kramdown
 
 # collections
 collections:
-  topics:
-    output: true
-    permalink: /:collection/:name
+#  topics:
+#    output: true
+#    permalink: /:collection/:name
